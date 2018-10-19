@@ -1,17 +1,20 @@
-Welcome to the Ticket_To_Ride wiki!
+# Welcome to the Ticket_To_Ride wiki!
 
-We are using Model-View-Controller for our structure.
+## We are using Model-View-Controller for our structure.
 
-Model:
+### Model:
 Player-PC1
--Skeleton completed
+* Skeleton completed
 
 Board-dsalazar10
--Skeleton completed
+* Skeleton completed
 
 Cards-NasarioS
--TODO Skeleton
+* TODO Skeleton
 
 
-View: TODO
-Controller: TODO
+### View: 
+* TODO
+
+### Controller: 
+* TODO
