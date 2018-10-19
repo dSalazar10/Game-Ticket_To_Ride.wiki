@@ -1,4 +1,3 @@
-# Model:
 Player-PC1
 * Skeleton completed
 
