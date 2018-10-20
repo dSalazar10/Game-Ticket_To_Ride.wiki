@@ -1,4 +1,4 @@
-Player-PC1
+Player-ProximaCentari
 * Skeleton completed
 * TODO Unit Test
 
